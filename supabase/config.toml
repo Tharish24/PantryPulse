@@ -1,0 +1,16 @@
+project_id = "mzdaluqmsjqeybzkuodq"
+
+[functions.pantry-ai]
+# The handler validates user sessions with Supabase Auth before AI access.
+verify_jwt = false
+
+[functions.auth-confirmed]
+# Public informational page only; no tokens or account data are processed.
+verify_jwt = false
+
+[auth]
+site_url = "https://mzdaluqmsjqeybzkuodq.supabase.co/functions/v1/auth-confirmed"
+additional_redirect_urls = ["https://mzdaluqmsjqeybzkuodq.supabase.co/functions/v1/auth-confirmed"]
+
+# Optional OTP email templates are in supabase/templates/.
+# The default free email sender uses confirmation links; its templates are left unchanged.
